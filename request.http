@@ -1,0 +1,32 @@
+###
+POST http://localhost:8080/api/tasks
+Content-Type: application/json
+
+{
+  "title": "Prepare report",
+  "description": "Monthly financial report"
+}
+
+###
+
+PATCH http://localhost:8080/api/tasks/2/status
+Content-Type: application/json
+
+{
+  "status": "DONE"
+}
+
+###
+
+GET http://localhost:8080/api/tasks?page=0&size=10&status=NEW
+Accept: application/json
+
+###
+
+GET http://localhost:8080/api/tasks/2
+Accept: application/json
+
+###
+
+DELETE http://localhost:8080/api/tasks/2
+Accept: application/json
